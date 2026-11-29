@@ -221,6 +221,7 @@ __marimo__/
 # Frontend & local databases
 frontend/node_modules/
 frontend/dist/
+*.db
 backend/hospital_v2.db
 backend/.env
 frontend/.env
